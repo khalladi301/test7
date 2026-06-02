@@ -1,0 +1,8 @@
+streamlit
+plotly
+numpy
+folium
+streamlit-folium
+laspy
+fpdf2>=2.7.0
+matplotlib
